@@ -1,0 +1,118 @@
+.kottadiv{
+    width: 1400px;
+    height: 1000px;
+    padding-top: 50px;
+    padding-left: 200px;
+    padding-right: 50px;
+}
+.box1{
+    background-color:#343C56 ;
+    width: 1250px;
+    height: 900px;
+    padding-left: 70px;
+    padding-top: 50px;
+        display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+    
+}
+.kic1{
+    padding-left: 84px;
+    padding-top: 46px;
+    display: flex;
+    padding-left: 20px;
+
+}
+.div1{
+    background-color: #FF0101;
+    width: 200px;
+    height: 40px;
+    top: 104px;
+    left: 224px;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 64px;
+    padding-top: 14px;
+}
+.div2{
+    background-color: #FF0101;
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 64px;
+    padding-top: 14px;
+}
+.div3{
+     background-color: #FF0101;
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 64px;
+    padding-top: 14px;
+}
+.div4{
+     background-color: #FF0101;
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+    text-align: center;
+    margin-left: 64px;
+    padding-top: 14px;
+}
+.bir1{
+    display: flex;
+}
+.bir2{
+    margin-left: 400px;
+}
+.flex{
+    background-color: black;
+    width: 264px;
+    height: 118px;
+    border-radius: 30px;
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 50px;
+   
+}
+.div5{
+ justify-content: center;
+    display: flex;
+}
+.div6{
+    background-color: #EB1616;
+    width: 400px;
+    height: 200px;
+    border-radius: 30px;
+    padding-left: 100px;
+    padding-top: 100px;
+    display: flex;
+}
+.boks1{
+    background-color: #61FF00;
+    width: 300px;
+    height: 109px;
+}
+.div7{
+     background-color: #EB1616;
+    width: 400px;
+    height: 200px;
+    border-radius: 30px;
+    padding-left: 100px;
+    padding-top: 100px; 
+    margin-left: 250px;
+    margin-right: 20px;
+}
+
+.con {
+    display: flex;
+}
+.boks2{
+     background-color: #61FF00;
+    width: 300px;
+    height: 109px;
+}
